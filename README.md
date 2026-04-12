@@ -26,6 +26,10 @@ Abaixo está a lista de certificados de conclusão de cursos, projetos e bootcam
 | 20 | *Técnicas de Exploração de Vulnerabilidades* | `GJKW30US` | [Acessar Certificado](https://www.dio.me/certificate/GJKW30US/share) |
 | 21 | *Pós-Exploração em Sistemas Comprometidos* | `N8DTEYEC` | [Acessar Certificado](https://www.dio.me/certificate/N8DTEYEC/share) |
 | 22 | *Man in the Middle: Ataques e Mitigações* | `EDPENAZZ` | [Acessar Certificado](https://www.dio.me/certificate/EDPENAZZ/share) |
+| 23 | *Hacking Ético: Vulnerabilidades e Testes de Invasão* | `807NLRYZ` | [Acessar Certificado](https://www.dio.me/certificate/807NLRYZ/share) |
+| 24 | *Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux* | `UYQSUHF0` | [Acessar Certificado](https://www.dio.me/certificate/UYQSUHF0/share) |
+
+
 
 ---
 *Atualizado em: Abril de 2026*
