@@ -28,8 +28,10 @@ Abaixo está a lista de certificados de conclusão de cursos, projetos e bootcam
 | 22 | *Man in the Middle: Ataques e Mitigações* | `EDPENAZZ` | [Acessar Certificado](https://www.dio.me/certificate/EDPENAZZ/share) |
 | 23 | *Hacking Ético: Vulnerabilidades e Testes de Invasão* | `807NLRYZ` | [Acessar Certificado](https://www.dio.me/certificate/807NLRYZ/share) |
 | 24 | *Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux* | `UYQSUHF0` | [Acessar Certificado](https://www.dio.me/certificate/UYQSUHF0/share) |
-
+| 25 | *Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger* | `OYGVJLTS` | [Acessar Certificado](https://www.dio.me/certificate/OYGVJLTS/share) |
+| 26 | *Avançando na Análise e Proteção de Ataques Cibernéticos* | `SMLPNJTF` | [Acessar Certificado](https://www.dio.me/certificate/SMLPNJTF/share) |
+| 27 | *Avançando na Análise e Proteção de Ataques Cibernéticos* | `SMLPNJTF` | [Acessar Certificado](https://www.dio.me/certificate/SMLPNJTF/share) |
 
 
 ---
-*Atualizado em: Abril de 2026*
+*Atualizado em: Maio de 2026*
